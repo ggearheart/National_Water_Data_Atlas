@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>California Farm Data · National Water Data Atlas</title>
+<meta name="description" content="The CDFA-led push to report farm water quality data once, into the Water Boards' systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/atlas.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav><div class="wrap"><b><a href="../index.html">National Water Data Atlas</a></b><a href="../index.html">Map</a><a href="../plates/principles.html">Principles</a><a href="../plates/network.html">Network</a><a href="../plates/metrics.html">Metrics</a><a href="../plates/measure.html">Measuring</a><a href="../plates/security.html">Water security</a><a href="../plates/costs.html">Costs & benefits</a><a href="../plates/california.html" aria-current="page">California</a><a href="../plates/next.html">Next steps</a><a href="../plates/sources.html">Sources</a></div></nav>
+<section class="band sea" id="ag"><div class="wrap">
+  <h2>California case: CDFA is pushing farm water quality reporting toward "report once" in the Water Boards' systems</h2>
+  <div class="split">
+    <div>
+      <p>California's Irrigated Lands Regulatory Program (ILRP) covers more than 29,000 farm operations on over six million acres. Growers report nitrogen applied and removed, irrigation and nutrient plans, and enrollment data, mostly through third-party coalitions into the Water Boards' GeoTracker system. Monitoring results sit in CEDEN and permits in CIWQS. Food safety and other programs collect overlapping data on their own.</p>
+      <p>In 2022 CDFA hired Crowe LLP to lead a Regulatory Alignment Study with CalEPA and the State Water Board. It covers the Produce Safety Program, the ILRP, confined animal permits and the statewide Winery Order. The study found fragmented reporting, uneven water quality reporting and no standard data format across GeoTracker, CIWQS and CEDEN. The final 18 recommendations came out on June 4, 2026. They keep food safety and water quality standards as they are and change how data are collected and shared.</p>
+      <p>The central data recommendation is a set of <b>Agricultural Water Quality Progress Dashboards</b>. These would be an interactive platform of anonymized, aggregated data, piloted on the Water Boards' central data system (GeoTracker or new cloud infrastructure), with nitrogen data from more than one agency.</p>
+    </div>
+    <div>
+      <div class="flow" aria-label="Proposed data flow">
+        <div class="stn"><b>Growers</b><span>Field-level nitrogen applied and removed, INMP, enrollment</span></div>
+        <div class="stn"><b>Coalitions</b><span>Third-party groups aggregate and submit for members</span></div>
+        <div class="stn hub"><b>Water Boards systems</b><span>GeoTracker (ILRP reports) &middot; CEDEN (monitoring) &middot; CIWQS (permits)</span></div>
+        <div class="stn new"><b>Proposed: Ag Water Quality Progress Dashboards</b><span>Anonymized, aggregated, with inter-agency nitrogen data, piloted on the Water Boards platform</span></div>
+        <div class="stn"><b>CDFA, Regional Boards, public, decision makers</b><span>See progress without new reports from growers</span></div>
+      </div>
+      <p class="note" style="margin-top:10px">Field-level grower records stay restricted. Today they are released only through Public Records Act requests. This is principle 5, tiered access, in practice.</p>
+    </div>
+  </div>
+  <h3 style="margin:26px 0 8px">How it got here</h3>
+  <div class="scroll"><table class="stack tl">
+    <thead><tr><th>When</th><th>Step</th><th>Lead</th></tr></thead>
+    <tbody id="agtl"></tbody>
+  </table></div>
+  <div class="cols" style="margin-top:22px">
+    <div class="pr"><h3>Principles it advances</h3><p>Principle 6, shared standards across GeoTracker, CEDEN and CIWQS. Principle 5, tiered access, with aggregates public and fields restricted. Principles 7 and 9, data stay with the Water Boards as producer and CDFA builds on their systems rather than a new silo.</p></div>
+    <div class="pr"><h3>Open questions</h3><p>Who funds and runs the pilot; how anonymization holds up in small watersheds; whether small farms that already use several portals see their reporting cut; and whether CDFA program data flow back to the Water Boards.</p></div>
+    <div class="pr"><h3>Why it matters nationally</h3><p>Farm nutrient reporting is a gap in almost every state's water data. A working report-once model between an agriculture agency and a water regulator would be a template for other states and for Internet of Water hubs.</p></div>
+  </div>
+  <p class="note" style="margin-top:14px">Compiled from search summaries of CDFA, Water Board and press sources. The CDFA and Water Board websites could not be opened directly for this atlas, so check the exact recommendation wording in the final report.</p>
+</div></section>
+<div class="band" style="padding-block:18px"><div class="wrap pn"><a href="costs.html">&larr; Costs and Benefits</a><a href="next.html">Next Steps &rarr;</a></div></div>
+<footer class="band"><div class="wrap">National Water Data Atlas, a working draft built on the Internet of Water principles. Not an official publication of any agency; status judgments are drafts and open to correction. <a href="https://github.com/ggearheart/REPO_NAME">Source on GitHub</a>.</div></footer>
+<script src="../assets/atlas.js"></script>
+</body>
+</html>

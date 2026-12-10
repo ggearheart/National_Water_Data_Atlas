@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>National Water Data Atlas</title>
+<meta name="description" content="A national atlas of open water data in the United States, built on the Internet of Water principles: state map, principles, network, metrics, measurement grid, water security indicators, costs and benefits, and a California farm data case.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/atlas.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav><div class="wrap"><b><a href="index.html">National Water Data Atlas</a></b><a href="index.html" aria-current="page">Map</a><a href="plates/principles.html">Principles</a><a href="plates/network.html">Network</a><a href="plates/metrics.html">Metrics</a><a href="plates/measure.html">Measuring</a><a href="plates/security.html">Water security</a><a href="plates/costs.html">Costs & benefits</a><a href="plates/california.html">California</a><a href="plates/next.html">Next steps</a><a href="plates/sources.html">Sources</a></div></nav>
+<section class="band sea2" id="map"><div class="wrap">
+  <div class="head">
+    <div>
+      <h1>The nation already collects the water data it needs. Most of it still doesn't connect.</h1>
+      <p class="lede">An atlas of open water data in the United States, built on the Internet of Water principles. It shows where states, tribes and coalition partners stand, how to measure progress, and who gains what from modernizing.</p>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><strong>4 : 1</strong><span>median benefit-cost ratio of public water data across 21 studies</span></div>
+      <div class="kpi"><strong>430M+</strong><span>water quality records in one federal portal, from 400+ organizations</span></div>
+      <div class="kpi"><strong>3 states</strong><span>with a statewide water data law or policy (CA, NM, OR)</span></div>
+      <div class="kpi"><strong>$15M/yr</strong><span>federal data-sharing pilot authorized for FY22 to FY26, now lapsed</span></div>
+    </div>
+  </div>
+  <div class="plate">
+    <div class="mapbox"><div class="grid" id="grid" role="group" aria-label="Tile map of US states"></div></div>
+    <aside class="legend">
+      <div>
+        <h3 style="margin-bottom:8px">Map layer</h3>
+        <div class="layers" id="layers">
+          <button data-k="all" aria-pressed="true">Connection score</button>
+          <button data-k="law" aria-pressed="false">Water data law</button>
+          <button data-k="iow" aria-pressed="false">IoW hub project</button>
+          <button data-k="wade" aria-pressed="false">Western rights exchange</button>
+        </div>
+      </div>
+      <div class="scale" id="scale"></div>
+      <div class="detail" id="detail" aria-live="polite"></div>
+      
+      <p class="note">Tiles show public records found for this atlas, not a full survey of all 50 states. Many states share data well without a specific law. Pick a state to read its entry.</p>
+    </aside>
+  </div>
+</div></section>
+<section class="band" id="plates"><div class="wrap">
+  <h2>An atlas in eight plates</h2>
+  <p>Start with the principles, or go straight to the measures, the water security indicators or the cost-benefit evidence.</p>
+  <div class="platecards"><a href="plates/principles.html"><div class="n">Plate I</div><h3>The Principles</h3><p>The nine Internet of Water principles in full, a measure for each, their definitions, and CARE for tribal data.</p></a><a href="plates/network.html"><div class="n">Plate II</div><h3>The Network</h3><p>The coalition as a federation of hubs: partners, roles and gaps.</p></a><a href="plates/metrics.html"><div class="n">Plate III</div><h3>Metrics</h3><p>Eleven measures of success with public baselines and proposed 2030 targets.</p></a><a href="plates/measure.html"><div class="n">Plate IV</div><h3>How We Measure</h3><p>Which grouping fits each principle, a 0 to 3 scale, and an editable state by data type grid.</p></a><a href="plates/security.html"><div class="n">Plate V</div><h3>Water Security</h3><p>Three EU-style headline indicators for scarcity, quality status and cost recovery, mapped to U.S. data.</p></a><a href="plates/costs.html"><div class="n">Plate VI</div><h3>Costs and Benefits</h3><p>Published benefit-cost ratios, who pays and who gains by stakeholder, and a program calculator.</p></a><a href="plates/california.html"><div class="n">Plate VII</div><h3>California Farm Data</h3><p>The CDFA-led push to report farm water quality data once, into the Water Boards' systems.</p></a><a href="plates/next.html"><div class="n">Plate VIII</div><h3>Next Steps</h3><p>Five moves that would close most of the gap by 2030.</p></a><a href="plates/sources.html"><div class="n">Reference</div><h3>Sources and Limits</h3><p>Every source cited in the atlas, and what the figures can and cannot show.</p></a></div>
+  <details><summary>Add your own state entries</summary>
+    <p class="note">Paste rows as <code>ST,law|iow|wade,Note</code>, one per line, for example <code>CO,iow,Colorado hub pilot under way</code>. They are added to the map in this browser only.</p>
+    <textarea id="paste" rows="4" style="width:100%;font:15px Overpass,sans-serif;padding:8px;border:1.5px solid var(--ink);background:var(--panel);color:var(--ink)"></textarea>
+    <button class="btn" type="button" id="apply" style="margin-top:8px">Add to map</button>
+  </details>
+</div></section>
+<footer class="band"><div class="wrap">National Water Data Atlas, a working draft built on the Internet of Water principles. Not an official publication of any agency; status judgments are drafts and open to correction. <a href="https://github.com/ggearheart/REPO_NAME">Source on GitHub</a>.</div></footer>
+<script src="assets/atlas.js"></script>
+</body>
+</html>

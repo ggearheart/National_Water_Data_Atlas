@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Costs and Benefits · National Water Data Atlas</title>
+<meta name="description" content="Published benefit-cost ratios, who pays and who gains by stakeholder, and a program calculator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/atlas.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav><div class="wrap"><b><a href="../index.html">National Water Data Atlas</a></b><a href="../index.html">Map</a><a href="../plates/principles.html">Principles</a><a href="../plates/network.html">Network</a><a href="../plates/metrics.html">Metrics</a><a href="../plates/measure.html">Measuring</a><a href="../plates/security.html">Water security</a><a href="../plates/costs.html" aria-current="page">Costs & benefits</a><a href="../plates/california.html">California</a><a href="../plates/next.html">Next steps</a><a href="../plates/sources.html">Sources</a></div></nav>
+<section class="band sea2" id="costs"><div class="wrap">
+  <h2>Every dollar spent on public water data returns about four, but the range is wide</h2>
+  <div class="split">
+    <div>
+      <p>The Nicholas Institute reviewed 21 studies of public water quantity data and found a median benefit-cost ratio of about 4 : 1. The spread comes from attribution. In a USGS reservoir redesign case, crediting 23 streamgages with the whole $900M saved gives $40 per dollar. If the gages are one of 50 equal inputs, the same case gives $0.80.</p>
+      <p>Few studies use sound economic methods, and none valued water quality data. Use the median for planning, and keep the range in view.</p>
+      <p class="note">Log scale. Each dot is a published estimate; the dashed line is break-even.</p>
+    </div>
+    <div class="fig" id="bcrfig"><svg id="bcr" role="img" aria-label="Benefit-cost ratios of water data on a log scale, from 0.8 to 40"></svg></div>
+  </div>
+
+  <h3 style="margin:34px 0 10px;font-size:24px">Who pays and who gains</h3>
+  <p>Modernization is a shared cost with uneven benefits. Choose a group to see what it puts in, what it gets back, the evidence, and the condition that has to hold for the benefit to arrive.</p>
+  <div class="who" id="who" role="group" aria-label="Stakeholder groups"></div>
+  <div class="card" id="card" aria-live="polite"></div>
+
+  <h3 style="margin:40px 0 10px;font-size:24px">Rough out a modernization program</h3>
+  <div class="calc">
+    <div>
+      <p>Unit costs are USGS streamgage figures from 2017. The benefit range applies the published ratios to your present-value cost, which is the same method the reviewed studies use. This is a screening estimate for budgets, not a valuation.</p>
+      <form class="form" id="f">
+        <label for="n">Monitoring sites added<input id="n" type="number" min="0" step="1" value="100"></label>
+        <label for="cap">Install cost per site ($)<input id="cap" type="number" min="0" step="500" value="32500"></label>
+        <label for="om">Annual upkeep per site ($)<input id="om" type="number" min="0" step="250" value="18850"></label>
+        <label for="plat">Data hub and staff per year ($)<input id="plat" type="number" min="0" step="10000" value="400000"></label>
+        <label for="yrs">Years<input id="yrs" type="number" min="1" max="50" value="20"></label>
+        <label for="dr">Discount rate (%)<input id="dr" type="number" min="0" max="15" step="0.5" value="3"></label>
+        <label for="sc" style="grid-column:1/-1">Ratio to highlight<select id="sc"></select></label>
+        <div style="grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="reset">Reset</button><button class="btn" type="button" id="copy">Copy summary</button></div>
+      </form>
+      <p class="note" style="margin-top:8px">The hub and staff figure is a sample value; replace it with your own.</p>
+    </div>
+    <div class="res">
+      <div class="note">Present-value cost</div>
+      <div class="big" id="pv">$0</div>
+      <div class="note" style="margin-top:12px">Implied benefits at each published ratio</div>
+      <div class="bars" id="bars"></div>
+      <p class="note" id="out" style="margin-top:12px"></p>
+    </div>
+  </div>
+</div></section>
+<div class="band" style="padding-block:18px"><div class="wrap pn"><a href="security.html">&larr; Water Security</a><a href="california.html">California Farm Data &rarr;</a></div></div>
+<footer class="band"><div class="wrap">National Water Data Atlas, a working draft built on the Internet of Water principles. Not an official publication of any agency; status judgments are drafts and open to correction. <a href="https://github.com/ggearheart/REPO_NAME">Source on GitHub</a>.</div></footer>
+<script src="../assets/atlas.js"></script>
+</body>
+</html>

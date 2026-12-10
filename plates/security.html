@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water Security · National Water Data Atlas</title>
+<meta name="description" content="Three EU-style headline indicators for scarcity, quality status and cost recovery, mapped to U.S. data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/atlas.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav><div class="wrap"><b><a href="../index.html">National Water Data Atlas</a></b><a href="../index.html">Map</a><a href="../plates/principles.html">Principles</a><a href="../plates/network.html">Network</a><a href="../plates/metrics.html">Metrics</a><a href="../plates/measure.html">Measuring</a><a href="../plates/security.html" aria-current="page">Water security</a><a href="../plates/costs.html">Costs & benefits</a><a href="../plates/california.html">California</a><a href="../plates/next.html">Next steps</a><a href="../plates/sources.html">Sources</a></div></nav>
+<section class="band" id="security"><div class="wrap">
+  <h2>Three headline numbers for water security would make the data gaps impossible to ignore</h2>
+  <p>The European Union does not track water security through hundreds of separate metrics. Through the European Environment Agency (EEA) and the Water Framework Directive (WFD), it reports a few headline indicators. Each one draws on many underlying datasets and comes out as one number per river basin. Policy makers get a clear number, and any missing data shows up as a gap in that number. A U.S. version, computed by watershed and season and then rolled up to states, would be one of the strongest levers for water data modernization.</p>
+  <div class="cols" style="margin-top:20px">
+    <div class="ind"><h3>Water scarcity: Water Exploitation Index plus (WEI+)</h3>
+      <div class="kpi"><strong>28%</strong><span>of EU territory faced water scarcity in at least one season in 2023</span></div>
+      <p>Total water consumption as a share of renewable freshwater, by sub-basin and by season. Consumption is what is withdrawn minus what is returned, so nothing is double-counted. Above 20% signals stress; above 40% is severe and unsustainable.</p>
+      <p class="m">U.S. today: USGS's first National Water Availability Assessment (January 2025, water years 2010 to 2020) models supply and use nationwide. It found enough water overall, but not everywhere and not at all times. Measured use, return flows and water rights are the gaps.</p></div>
+    <div class="ind"><h3>Water quality: WFD water body status</h3>
+      <div class="kpi"><strong>37%</strong><span>of EU surface water bodies in good or high ecological status; 29% in good chemical status (2021 data)</span></div>
+      <p>Every river, lake and aquifer is rated high, good, moderate, poor or bad. Under "one out, all out", failing any one biological, chemical or physical test means the water body is not "good", so missing monitoring data blocks a good rating.</p>
+      <p class="m">U.S. today: EPA's ATTAINS compiles states' impaired-waters lists and water quality assessments. States assess with different methods and cover different shares of their waters, so there is no comparable national status.</p></div>
+    <div class="ind"><h3>Economics: cost recovery (WFD Article 9)</h3>
+      <div class="kpi"><strong>$1.2T+</strong><span>U.S. drinking water and wastewater needs over 20 years, from EPA's two needs surveys</span></div>
+      <p>Article 9 requires member states to recover the financial, environmental and resource costs of water services. They report volumes, revenues and costs for drinking water supply, public irrigation and sewerage.</p>
+      <p class="m">U.S. today: no national cost-recovery measure. EPA's surveys estimate needs ($625B for drinking water, $630.1B for wastewater), but utility revenues, costs and affordability are not reported in a shared format.</p></div>
+  </div>
+
+  <h3 style="margin:34px 0 8px;font-size:24px">What feeds each indicator, and where the U.S. data sit</h3>
+  <p>The inputs below are typical of each indicator, not the EEA's official specification. The last column links each input to a data type in the <a href="measure.html">state by data type grid</a>, so a state's grid scores show how ready it is to compute each indicator.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Indicator</th><th>Input group</th><th>Inputs</th><th>U.S. source today</th><th>Grid data type</th></tr></thead>
+    <tbody id="sec"></tbody>
+  </table></div>
+
+  <div class="split" style="margin-top:30px">
+    <div><h3 style="font-size:24px;margin-bottom:8px">Start with scarcity, in one western basin</h3>
+      <p>Of the three, a WEI+-style index is the readiest pilot. The national assessment already models supply and use, so the missing pieces are measured withdrawals, return flows and water rights. Those are exactly what principles 4, 6 and 9 address and what the archived western rights exchange used to carry.</p></div>
+    <ol class="steps">
+      <li><b>Scarcity first.</b> Compute a seasonal consumption-to-supply ratio by watershed in one basin, using USGS models where meters are missing and flagging each modeled input.</li>
+      <li><b>Quality status second.</b> Roll up Water Quality Portal results and ATTAINS decisions by watershed with a one-out, all-out rule, and report "not enough data" as its own class instead of hiding it.</li>
+      <li><b>Cost recovery last.</b> It needs a shared reporting format for utility revenues and costs, which does not yet exist nationally.</li>
+      <li><b>Show the inputs, not only the index.</b> Publish each headline number with the share of its inputs that are measured, modeled or missing. That share is the data modernization metric.</li>
+    </ol>
+  </div>
+  <p class="note" style="margin-top:14px">The outline of these three indicators began from an AI search summary shared for this atlas. EU definitions and figures were checked against EEA, OECD and WFD sources; U.S. figures against USGS and EPA.</p>
+</div></section>
+<div class="band" style="padding-block:18px"><div class="wrap pn"><a href="measure.html">&larr; How We Measure</a><a href="costs.html">Costs and Benefits &rarr;</a></div></div>
+<footer class="band"><div class="wrap">National Water Data Atlas, a working draft built on the Internet of Water principles. Not an official publication of any agency; status judgments are drafts and open to correction. <a href="https://github.com/ggearheart/REPO_NAME">Source on GitHub</a>.</div></footer>
+<script src="../assets/atlas.js"></script>
+</body>
+</html>
