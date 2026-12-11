@@ -2,7 +2,7 @@
 
 A national atlas of open water data in the United States, built on the nine [Internet of Water Principles](https://internetofwater.org/internet-of-water-principles/). It maps where states, tribes and coalition partners stand, proposes how to measure progress, adapts EU-style water security indicators, and lays out the costs and benefits of water data modernization.
 
-**Live site:** https://ggearheart.github.io/REPO_NAME/
+**Live site:** https://ggearheart.github.io/National_Water_Data_Atlas/
 
 Companion to the [California Open Water Data Atlas](https://ggearheart.github.io/CA_Open_Water_Data_Atlas/).
 
